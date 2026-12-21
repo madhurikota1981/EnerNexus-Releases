@@ -1,0 +1,269 @@
+VRTeX EnerNexus
+END-USER LICENCE AGREEMENT
+Version 1.0, 28 November 2026
+
+PLEASE READ THIS AGREEMENT CAREFULLY BEFORE INSTALLING OR USING THE SOFTWARE.
+
+This End-User Licence Agreement ("Agreement") is a legal agreement between you, the
+person or organisation installing or using the Software ("Customer", "you"), and
+
+    VRTeX Solutions Pvt Ltd
+    Flat 2B, AR Elegance, 2-2-647/77/G23 & 24, Bagh Amberpet
+    Hyderabad 500013, Telangana, India
+    Email: madhurik@vrtexsolutions.in
+    ("VRTeX", "we", "us").
+
+By selecting "I accept", typing "yes", using the option that accepts this Agreement in an
+unattended installation, or by installing, copying or using the Software, you agree to be
+bound by this Agreement. If you are accepting on behalf of an organisation, you confirm
+that you are authorised to bind it. If you do not agree, do not install or use the
+Software.
+
+
+1. DEFINITIONS
+
+1.1 "Software" means VRTeX EnerNexus and every related installer, prerequisite package,
+    program, library, configuration file, database, user interface, update, upgrade and
+    documentation that VRTeX supplies for it, in any form, excluding the Third-Party
+    Components and the Gateway Software.
+
+1.2 "Gateway Software" means the VRTeX gateway software (VRMPGW, also called vrmpgw),
+    including its drivers, tools and firmware packages, whether installed by the EnerNexus
+    setup or by the gateway setup. The Gateway Software is free software licensed under the
+    GNU General Public License, version 3 or (at your option) any later version
+    ("GPL-3.0-or-later"). It is NOT covered by this Agreement; see Section 4.4.
+
+1.3 "AMC Licence" means the licence file, key or annual maintenance contract issued by
+    VRTeX that enables the Software for a particular installation and period.
+
+1.4 "Installation" means one copy of the Software installed on one computer
+    for one plant, as identified by the AMC Licence.
+
+1.5 "Third-Party Components" means software owned by third parties that is supplied with
+    or installed by the Software, as listed in the file THIRD-PARTY-NOTICES.txt.
+
+1.6 "Fees" means the amounts actually paid by the Customer to VRTeX (or to an authorised
+    VRTeX reseller) for the Software and its AMC Licence.
+
+
+2. LICENCE GRANT
+
+2.1 Subject to your compliance with this Agreement and to a valid AMC Licence, VRTeX grants
+    you a non-exclusive, non-transferable, non-sublicensable, revocable licence to install
+    and use the Software, in object code form only, on the number of Installations covered
+    by your AMC Licence, solely for monitoring and operating your own plant for your
+    internal business purposes.
+
+2.2 You may make one copy of the installation files for backup and recovery purposes,
+    provided that all copyright and proprietary notices are kept.
+
+2.3 Where the AMC Licence expires or is withdrawn, some or all functions of the Software
+    may stop working or become read-only. This is the intended behaviour of the licensing
+    system and is not a defect.
+
+2.4 The Software is licensed, not sold. VRTeX and its licensors keep all right, title and
+    interest in the Software, including all intellectual property rights. All rights not
+    expressly granted in this Agreement are reserved.
+
+
+3. RESTRICTIONS
+
+You must not, and must not allow anyone else to:
+
+(a) copy, modify, translate, adapt or create derivative works of the Software, except as
+    expressly permitted by this Agreement;
+(b) reverse engineer, decompile or disassemble the Software, or attempt to derive its
+    source code, except to the extent that applicable law expressly permits it despite
+    this restriction, and then only after giving VRTeX written notice;
+(c) remove, disable, tamper with, bypass or circumvent the AMC licensing, licence checks,
+    integrity checks, signature checks or any other technical protection of the Software,
+    or use the Software with a licence file or key that VRTeX did not issue for that
+    Installation;
+(d) sell, rent, lease, lend, sublicense, distribute, publish, transfer or make the Software
+    available to any third party, including as a hosted or bureau service, except for
+    contractors acting on your behalf and bound by this Agreement;
+(e) use the Software on more Installations than your AMC Licence covers;
+(f) remove or alter any copyright, trademark or other proprietary notice in the Software;
+(g) use the Software in breach of any applicable law, including export control laws.
+
+
+4. THIRD-PARTY COMPONENTS
+
+4.1 The Software includes or installs Third-Party Components. Each Third-Party Component is
+    licensed to you under its own licence, listed with it in THIRD-PARTY-NOTICES.txt, and
+    not under this Agreement. Nothing in this Agreement restricts any right you have under
+    such a licence.
+
+4.2 Where a Third-Party Component's licence requires VRTeX to offer its source code, the
+    offer is set out in THIRD-PARTY-NOTICES.txt.
+
+4.3 Third-Party Components are provided by VRTeX "AS IS" on the same terms as Section 6.
+
+4.4 The Gateway Software is licensed to you under GPL-3.0-or-later, not under this
+    Agreement. Its complete corresponding source code is available from VRTeX under the
+    written offer in THIRD-PARTY-NOTICES.txt.
+    Nothing in this Agreement restricts your rights under the GPL. As the GPL states, the
+    Gateway Software is provided without any warranty. Sections 5, 7 and 8 of this
+    Agreement still apply to the use of EnerNexus together with the Gateway Software, to the
+    extent the GPL permits.
+
+
+5. NOT A SAFETY OR PROTECTION SYSTEM
+
+5.1 The Software is a monitoring, data-recording and supervisory tool. It is NOT a safety
+    system, a protection system or a substitute for one.
+
+5.2 Monitoring, alarms and the opening or closing of breakers or other equipment through
+    the Software do not replace protection relays, interlocks, emergency stops, isolation
+    procedures, permits to work or the judgement of qualified and authorised personnel.
+    Commands may be delayed, lost, refused or executed incorrectly because of
+    communication failures, device faults, configuration errors or other causes.
+
+5.3 You are solely responsible for the safe design, operation and maintenance of your
+    plant and equipment, for compliance with grid codes, electrical safety rules and other
+    applicable regulations, and for making sure that every control action is safe before
+    it is taken.
+
+5.4 You must not use the Software in any application where its failure could lead
+    directly to death, personal injury or severe physical or environmental damage.
+
+
+6. DISCLAIMER OF WARRANTIES
+
+6.1 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE SOFTWARE IS PROVIDED "AS IS" AND
+    "AS AVAILABLE", WITH ALL FAULTS AND WITHOUT WARRANTY OF ANY KIND. VRTEX AND ITS
+    LICENSORS EXPRESSLY DISCLAIM ALL WARRANTIES, CONDITIONS AND REPRESENTATIONS, WHETHER
+    EXPRESS, IMPLIED, STATUTORY OR OTHERWISE, INCLUDING ANY IMPLIED WARRANTY OR CONDITION OF
+    MERCHANTABILITY, SATISFACTORY QUALITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE AND
+    NON-INFRINGEMENT, AND ANY WARRANTY ARISING FROM COURSE OF DEALING OR USAGE OF TRADE.
+
+6.2 WITHOUT LIMITING SECTION 6.1, VRTEX DOES NOT WARRANT THAT THE SOFTWARE WILL MEET YOUR
+    REQUIREMENTS, THAT IT WILL OPERATE UNINTERRUPTED, SECURELY OR ERROR-FREE, THAT DEFECTS
+    WILL BE CORRECTED, OR THAT ANY READING, MEASUREMENT, CALCULATION, KPI, REPORT, ALARM OR
+    OTHER DATA PRODUCED BY THE SOFTWARE WILL BE ACCURATE, COMPLETE OR TIMELY.
+
+6.3 Any support, maintenance or warranty that VRTeX gives under a separate written AMC or
+    supply contract is governed only by that contract.
+
+
+7. YOUR DATA, BACKUPS AND VERIFICATION
+
+7.1 You are responsible for making and testing regular backups of the Software's data and
+    configuration, and for keeping them in a safe place. VRTeX is not responsible for any
+    loss or corruption of data.
+
+7.2 You must verify readings, reports, calculations and other data produced by the
+    Software against independent sources before relying on them for any commercial,
+    billing, regulatory, safety or operational decision.
+
+7.3 You are responsible for the security of the computers, networks, accounts and
+    passwords on which the Software runs, and for keeping the operating system and
+    Third-Party Components up to date where VRTeX supplies updates.
+
+
+8. LIMITATION OF LIABILITY
+
+8.1 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT WILL VRTEX, ITS
+    DIRECTORS, EMPLOYEES, AGENTS, RESELLERS OR LICENSORS BE LIABLE FOR ANY INDIRECT,
+    INCIDENTAL, SPECIAL, EXEMPLARY, PUNITIVE OR CONSEQUENTIAL LOSS OR DAMAGE, OR FOR ANY
+    LOSS OF GENERATION OR ENERGY YIELD, REVENUE, PROFIT, TARIFF, INCENTIVE, CONTRACT,
+    BUSINESS, GOODWILL, ANTICIPATED SAVINGS, DATA OR USE, OR FOR DOWNTIME, GRID PENALTIES,
+    EQUIPMENT DAMAGE OR THE COST OF SUBSTITUTE GOODS OR SERVICES, HOWEVER CAUSED AND UNDER
+    ANY THEORY OF LIABILITY (CONTRACT, TORT INCLUDING NEGLIGENCE, STATUTORY DUTY OR
+    OTHERWISE), EVEN IF VRTEX HAS BEEN ADVISED OF THE POSSIBILITY OF SUCH LOSS.
+
+8.2 TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE TOTAL AGGREGATE LIABILITY OF
+    VRTEX AND ITS LICENSORS ARISING OUT OF OR IN CONNECTION WITH THIS AGREEMENT OR THE
+    SOFTWARE, UNDER ANY THEORY OF LIABILITY, WILL NOT EXCEED THE FEES PAID BY YOU FOR
+    ENERNEXUS IN THE TWELVE (12) MONTHS IMMEDIATELY BEFORE THE EVENT GIVING RISE TO THE
+    CLAIM.
+
+8.3 Nothing in this Agreement excludes or limits any liability that cannot be excluded or
+    limited under applicable law, including liability for fraud or fraudulent
+    misrepresentation, for gross negligence or wilful misconduct, or for death or personal
+    injury caused by negligence. In those cases the exclusions and limits above apply only
+    to the extent that the law allows.
+
+8.4 The limitations in this Section 8 are an essential basis of the bargain between the
+    parties and apply even if any limited remedy fails of its essential purpose.
+
+
+9. INDEMNITY
+
+To the maximum extent permitted by applicable law, you will defend, indemnify and hold
+harmless VRTeX, its directors, employees, agents and licensors against all claims,
+proceedings, losses, damages, liabilities, costs and expenses (including reasonable legal
+fees) brought by any third party or arising from: (a) your breach of this Agreement; (b)
+your use of the Software otherwise than in accordance with this Agreement and its
+documentation; (c) the operation of your plant, including any control action taken with
+the Software; or (d) data or configuration that you or your contractors provide.
+
+
+10. TERM AND TERMINATION
+
+10.1 This Agreement starts when you accept it and continues until terminated.
+
+10.2 Your rights under this Agreement end automatically, without notice, if you breach it,
+     or when your AMC Licence for an Installation expires or is withdrawn and is not
+     renewed, to the extent that the licence covered that Installation.
+
+10.3 VRTeX may terminate this Agreement by written notice if you breach it and, where the
+     breach can be remedied, do not remedy it within thirty (30) days of the notice.
+
+10.4 You may terminate this Agreement at any time by uninstalling the Software and
+     destroying all copies.
+
+10.5 On termination you must stop using the Software and uninstall and destroy all copies.
+     Termination does not entitle you to a refund except as stated in a separate written
+     contract with VRTeX.
+
+
+11. UPDATES AND AUDIT
+
+11.1 VRTeX may supply updates, upgrades or replacement versions. Unless they come with
+     their own terms, they are part of the Software and governed by this Agreement.
+
+11.2 On reasonable written notice, you will provide information reasonably requested by
+     VRTeX to confirm that the Software is used in accordance with this Agreement.
+
+
+12. GENERAL
+
+12.1 Governing law. This Agreement and any dispute or claim arising out of or in
+     connection with it are governed by the laws of India.
+
+12.2 Jurisdiction. The courts at Hyderabad, Telangana, India have exclusive jurisdiction
+     over any dispute or claim arising out of or in connection with this Agreement or the
+     Software.
+
+12.3 Entire agreement. This Agreement, together with your AMC Licence and any separate
+     written AMC or supply contract signed by VRTeX, is the entire agreement between the
+     parties about the Software and supersedes all earlier proposals and understandings.
+     If this Agreement conflicts with such a signed contract, the signed contract prevails
+     to the extent of the conflict. Terms in your purchase orders or similar documents do
+     not apply.
+
+12.4 Severability. If any provision of this Agreement is held invalid or unenforceable, it
+     is to be enforced to the maximum extent permitted and the remaining provisions stay
+     in full force.
+
+12.5 Survival. Sections 2.4, 3, 4, 5, 6, 7, 8, 9, 10.5 and 12, and any other provision
+     that by its nature should survive, survive termination of this Agreement.
+
+12.6 No waiver. A failure or delay by VRTeX in enforcing any right is not a waiver of it.
+
+12.7 Assignment. You may not assign or transfer this Agreement or any rights under it
+     without VRTeX's prior written consent. VRTeX may assign it to a successor of its
+     business.
+
+12.8 Force majeure. VRTeX is not liable for any failure or delay caused by events beyond
+     its reasonable control.
+
+12.9 Notices. Notices to VRTeX must be sent in writing to the address or email shown at the
+     start of this Agreement.
+
+12.10 Language. This Agreement is made in English. Any translation is for convenience only.
+
+
+Copyright (c) 2026 VRTeX Solutions Pvt Ltd. All rights reserved.
+VRTeX and EnerNexus are trademarks of VRTeX Solutions Pvt Ltd.
