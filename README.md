@@ -34,12 +34,12 @@ Download the two files for your system from the [latest release](https://github.
 **Windows**
 
 1. Run `EnerNexus-Prerequisites-v2.exe`. If Windows must restart, sign in again with the same account. The setup continues by itself.
-2. Run `EnerNexus-Setup-PC64-2.0.0.exe` and choose **Install for all users**.
+2. Run `EnerNexus-Setup-PC64-2.1.0.exe` and choose **Install for all users**.
 
 **Ubuntu**
 
 1. Run `EnerNexus-Prerequisites-PC64-v2.run`.
-2. Run `EnerNexus-Setup-PC64-2.0.0.run` as the user that will run EnerNexus, without sudo.
+2. Run `EnerNexus-Setup-PC64-2.1.0.run` as the user that will run EnerNexus, without sudo.
 
 On an Ubuntu desktop, allow the file to run as a program in its **Properties**, then right-click it and choose **Run as a Program**. On a PC without a desktop, type `sh` and the file name.
 
